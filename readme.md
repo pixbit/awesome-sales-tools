@@ -17,6 +17,10 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 
 - [Yesware](http://www.yesware.com) - See click updates on links and opens (30% HQ Raleigh discount).
 
+## Outbound Sales
+
+- [SalesLabel](https://sales-label.com) - White-label outbound sales infrastructure for B2B agencies, including cold email deliverability, sender warm-up, mailbox rotation, and sequencing under your agency brand.
+
 
 ## Contribute
 
