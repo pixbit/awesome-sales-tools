@@ -18,6 +18,11 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [Yesware](http://www.yesware.com) - See click updates on links and opens (30% HQ Raleigh discount).
 
 
+
+## Lead Generation
+
+- [GMapsScraper AI](https://gmapsscraper.io) - Extract Google Maps business leads (names, phones, emails, ratings) via Chrome extension, REST API, or MCP. Open source: https://github.com/gmapsscraper/gmapsscraper.
+
 ## Contribute
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
